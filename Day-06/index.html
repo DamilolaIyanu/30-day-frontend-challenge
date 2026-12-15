@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-06 Forms</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Students details</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="emmail" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label for="dateofbirth">Date of Birth:</label>
+            <input type="date" id="dateofbirth" name="dateofbirth"><br><br>
+
+            <label for="gender">Gender:</label>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="others">Other</label>
+            <input type="radio" id="other" name="gender" value="Other"><br><br>
+
+            <label for="coursechoice">Course</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>Javascript</option>
+            </select>
+            <p>Which ot these are you interested in?</p>
+            <label for="swimming">Swimming</label>
+            <input type="checkbox" id="swimming" name="swimming" value="Swimming"><br><br>
+            <label for="cooking">Cooking</label>
+            <input type="checkbox" id="cooking" name="cooking" value="Cooking"><br><br>
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="coding" name="coding" value="Coding"><br><br>
+            <label for="music">Music</label>
+            <input type="checkbox" id="music" name="music" value="Music"><br><br>
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="sports" name="sports" value="Sports"><br><br>
+
+            <p><label for="message">Message:</label></p>
+            <textarea id="message" name="message" rows="4" cols="40" placeholder="Write your message here..."></textarea><br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+</html>
